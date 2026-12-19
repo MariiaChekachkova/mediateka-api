@@ -15,6 +15,7 @@ Done when each statement below is true on a running server.
 - `GET /docs` shows a Swagger UI page that renders `docs/openapi.yaml`.
 - `GET /docs/` shows the same page; a redirect to `/docs` is allowed.
 - `GET /docs/openapi.yaml` returns the description file.
+- Under `/docs/`, only the page, `openapi.yaml` and the Swagger UI files the page loads are served; other paths, such as the Swagger UI package's sample `index.html`, give 404.
 - These pages respond without a session, for every `NODE_ENV` value.
 - The `/docs` page works with no internet connection once the dependencies are installed.
 - Endpoints that need a session still respond with 401 without one.

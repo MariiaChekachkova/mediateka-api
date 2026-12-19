@@ -85,6 +85,17 @@ curl.exe -b cookies.txt http://localhost:3000/auth/me
 curl.exe -b cookies.txt http://localhost:3000/media
 ```
 
+## API documentation
+
+With the server running, open `http://localhost:3000/docs` in a browser. The page describes every endpoint and works without an internet connection.
+
+To call the endpoints from the page:
+
+1. Open `POST /auth/login`, select **Try it out**, keep the demo user in the example body and select **Execute**.
+2. Call any other endpoint with **Try it out**. The browser sends the session cookie for you.
+
+The description file is `docs/openapi.yaml`, also served at `http://localhost:3000/docs/openapi.yaml`.
+
 ## Scripts
 
 | Script                 | What it does                                                   |

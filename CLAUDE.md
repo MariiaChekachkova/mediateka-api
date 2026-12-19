@@ -6,6 +6,7 @@ REST API for a personal media list. Express 5, Prisma 7 (SQLite), Zod 4, TypeScr
 
 - `PRD.md`: product scope, business rules and open product questions. Read it before you change how media items, statuses, ratings, completion dates or accounts behave, and before you add a feature.
 - `ROADMAP.md`: planned tasks in priority order. Read it when you choose the next task or when you start a task from it.
+- `docs/openapi.yaml`: OpenAPI description of every endpoint, served at `/docs`. Update it in the same change as the code whenever an endpoint's path, input, output or status codes change.
 - `specs/<feature>.md`: feature specs. Read a feature's spec before you implement or change that feature.
 
 ## Reuse before you add
