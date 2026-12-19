@@ -186,7 +186,8 @@ paths:
       description: |
         Requires the `session` cookie.
         Returns the current user's items, one page at a time: newest first by
-        default, or by rating with `sort=rating`.
+        default, or by rating with `sort=rating`. `status` and `type` filter
+        the items; together they return only items that match both.
       parameters:
         - name: status
           in: query
@@ -194,6 +195,14 @@ paths:
           description: Return only items with this status.
           schema:
             $ref: "#/components/schemas/MediaStatus"
+        - name: type
+          in: query
+          required: false
+          description: |
+            Return only items of this type. Without `type`, items of all types are returned.
+            Combined with `status`, returns only items that match both.
+          schema:
+            $ref: "#/components/schemas/MediaType"
         - name: sort
           in: query
           required: false
