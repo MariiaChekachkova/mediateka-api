@@ -5,6 +5,7 @@ REST API for a personal media list. Express 5, Prisma 7 (SQLite), Zod 4, TypeScr
 ## Docs
 
 - `PRD.md`: product scope, business rules and open product questions. Read it before you change how media items, statuses, ratings, completion dates or accounts behave, and before you add a feature.
+- `ROADMAP.md`: planned tasks in priority order. Read it when you choose the next task or when you start a task from it.
 
 ## Reuse before you add
 
