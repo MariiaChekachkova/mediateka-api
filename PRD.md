@@ -14,9 +14,9 @@ Each user account belongs to one person and holds that person's own list. Users 
 
 - Accounts: register with email and password, log in, log out, get the current user. A session lives in an HTTP-only cookie.
 - Media items: create, read one, update, delete.
-- Media list: newest first, paginated, filtered by status.
+- Media list: newest first or sorted by rating, paginated, filtered by status.
 
-No other features are planned now.
+The filter by type is planned in `ROADMAP.md`. No other features are planned now.
 
 ## Business rules
 
@@ -44,7 +44,8 @@ No other features are planned now.
 
 ### Media list
 
-- Sorted by creation date, newest first.
+- Sorted by creation date, newest first, by default.
+- Optional sort by rating: highest first; items without a rating come after all rated items; items with the same rating, or without a rating, newest first. Sorting changes only the order, never which items are listed.
 - Optional filter by status.
 - 20 items per page by default, at most 100.
 

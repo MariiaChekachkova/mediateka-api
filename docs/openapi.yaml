@@ -185,7 +185,8 @@ paths:
       summary: List media items
       description: |
         Requires the `session` cookie.
-        Returns the current user's items, newest first, one page at a time.
+        Returns the current user's items, one page at a time: newest first by
+        default, or by rating with `sort=rating`.
       parameters:
         - name: status
           in: query
@@ -193,6 +194,17 @@ paths:
           description: Return only items with this status.
           schema:
             $ref: "#/components/schemas/MediaStatus"
+        - name: sort
+          in: query
+          required: false
+          description: |
+            Order of the items. Sorting changes only the order, never which items are returned.
+            - `createdAt`: newest first.
+            - `rating`: highest rating first; items without a rating come after all rated items. Items with the same rating, or without a rating, are newest first.
+          schema:
+            type: string
+            enum: [createdAt, rating]
+            default: createdAt
         - name: page
           in: query
           required: false
